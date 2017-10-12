@@ -3,9 +3,9 @@
 
 ## Clone repository:
 
-git clone https://github.com/uchandra/git-command.git To get to fetch new/recent repository
+git clone https://github.com/uchandra/git-command.git To fetch new/recent repository
 
-## // Update latest code from Gir repository
+## Update latest code from Gir repository
 git pull origin master
 
 ## To check status of latest changed of worked file
