@@ -5,7 +5,7 @@
 
 git clone https://github.com/uchandra/git-command.git To fetch new/recent repository
 
-## Update latest code from Gir repository
+## Update latest code from Git repository
 git pull origin master
 
 ## To check status of latest changed of worked file
